@@ -203,6 +203,22 @@ function auScroll() {
 mesurerPlaces();
 auScroll();
 window.addEventListener('scroll', auScroll);
+
+// quand on rafraîchit, Safari replace la page sans prévenir : on vérifie pendant les premières secondes
+let positionVue = window.scrollY;
+const verification = setInterval(function () {
+  if (window.scrollY !== positionVue) {
+    positionVue = window.scrollY;
+    auScroll();
+  }
+}, 100);
+window.addEventListener('load', function () {
+  mesurerPlaces();
+  auScroll();
+  setTimeout(function () {
+    clearInterval(verification);
+  }, 5000);
+});
 window.addEventListener('resize', function () {
   mesurerPlaces();
   auScroll();

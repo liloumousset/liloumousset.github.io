@@ -34,8 +34,12 @@ main {
   height: 91rem;
 }
 
-#projets-pro {
-  scroll-margin-top: 0;
+#qui-suis-je,
+#projets-pro,
+#projets-etudes,
+#competences,
+#contact {
+  scroll-margin-top: 6rem;
 }
 
 h2 {
