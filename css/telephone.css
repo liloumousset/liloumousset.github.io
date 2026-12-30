@@ -315,17 +315,17 @@ h1 {
 }
 
 #qui-suis-je .lilou {
-  top: 47.5rem;
+  top: 46.7rem;
   left: 8rem;
   width: 23rem;
   height: 39.2rem;
 }
 
 #qui-suis-je .ombre {
-  top: 84.2rem;
-  left: 13.4rem;
-  width: 12.5rem;
-  height: 3.2rem;
+  top: 82.5rem;
+  left: 15.6rem;
+  width: 11.2rem;
+  height: 2.8rem;
 }
 
 .domaine-video {
@@ -791,8 +791,12 @@ h1 {
 }
 
 .nom {
-  width: 20rem;
-  margin-left: -10rem;
+  width: 24.6rem;
+  margin-left: -12.3rem;
+}
+
+.nom b {
+  font-size: 2rem;
 }
 
 .au-milieu .nom {
@@ -939,10 +943,10 @@ h1 {
 }
 
 #contact .ombre {
-  top: 75.9rem;
+  top: 75.5rem;
   left: 16.4rem;
-  width: 9.8rem;
-  height: 2.6rem;
+  width: 9.6rem;
+  height: 2.4rem;
 }
 
 .signature {

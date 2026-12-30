@@ -1467,9 +1467,9 @@ h1 {
   position: absolute;
   top: calc(100% + 2.4rem);
   left: 50%;
-  width: 24rem;
+  width: 27rem;
   height: 7.6rem;
-  margin-left: -12rem;
+  margin-left: -13.5rem;
   display: grid;
   place-content: center;
   border-radius: 50%;

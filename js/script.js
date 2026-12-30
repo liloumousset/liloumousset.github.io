@@ -351,10 +351,3 @@ boutonMail.addEventListener('click', function () {
     }, 2000);
   });
 });
-
-// À enlever quand le CV sera en ligne
-document.querySelectorAll('a[href="#"]').forEach(function (lien) {
-  lien.addEventListener('click', function (e) {
-    e.preventDefault();
-  });
-});
