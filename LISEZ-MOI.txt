@@ -1,0 +1,18 @@
+PORTFOLIO DE LILOU MOUSSET
+
+Pour voir le site : double-clique sur index.html (il faut internet pour la typo des titres).
+
+index.html   le contenu
+css/         le style. 1rem = 10 px de la maquette Canva
+js/          les animations, le carrousel et l'agrandissement des images
+images/  videos/  polices/
+
+IL RESTE À COMPLÉTER (cherche "TODO" dans index.html)
+- Mon CV : 2 liens (menu et contact)
+
+AJOUTER UN PROJET DANS « ET AUSSI »
+Copie un bloc <button class="projet ..."> et change l'image, le nom, le type (affiche, photo ou site)
+et --ratio (largeur de l'image divisée par sa hauteur).
+Les points et les flèches s'adaptent tout seuls.
+
+Typo des textes : Outfit (libre, licence dans le dossier polices).

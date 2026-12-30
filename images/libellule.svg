@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 114">
+  <defs><linearGradient id="ailes" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30b7c3"/><stop offset="1" stop-color="#ccfbff"/></linearGradient></defs>
+  <path fill="url(#ailes)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z" transform="translate(131.6 24.9) rotate(-102.7) scale(0.756 1.814) translate(-20.0 -25.5)"/>
+  <path fill="url(#ailes)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z" transform="translate(48.1 27.2) rotate(99.5) scale(0.756 1.814) translate(-20.0 -25.5)"/>
+  <path fill="url(#ailes)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z" transform="translate(50.1 49.8) rotate(71.8) scale(0.563 1.814) translate(-20.0 -25.5)"/>
+  <path fill="url(#ailes)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z" transform="translate(89.9 67.9) rotate(0.0) scale(0.191 1.814) translate(-20.0 -25.5)"/>
+  <path fill="url(#ailes)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z" transform="translate(89.9 50.8) rotate(-180.0) scale(0.262 0.258) translate(-20.0 -25.5)"/>
+  <path fill="url(#ailes)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z" transform="translate(89.9 20.6) rotate(0.0) scale(0.456 0.258) translate(-20.0 -25.5)"/>
+  <path fill="url(#ailes)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z" transform="translate(131.6 47.8) rotate(-74.6) scale(0.563 1.814) translate(-20.0 -25.5)"/>
+  <path fill="url(#ailes)" d="M48 0A16 16 0 01 48 32H16A16 16 0 01 16 0Z" transform="translate(89.9 36.0) rotate(90.0) scale(0.302 0.384) translate(-32.0 -16.0)"/>
+</svg>

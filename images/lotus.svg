@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 73">
+  <defs><linearGradient id="rose" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff63a4"/><stop offset="1" stop-color="#ffdae9"/></linearGradient></defs>
+  <path fill="url(#rose)" transform="translate(64.4 32.5) rotate(0.0) scale(1.089 1.275) translate(-20 -25.5)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z"/>
+  <path fill="url(#rose)" transform="translate(30.8 51.0) rotate(-71.2) scale(0.616 1.113) translate(-20 -25.5)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z"/>
+  <path fill="url(#rose)" transform="translate(33.3 40.1) rotate(-41.3) scale(0.609 1.306) translate(-20 -25.5)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z"/>
+  <path fill="url(#rose)" transform="translate(44.4 38.2) rotate(-21.5) scale(0.885 1.142) translate(-20 -25.5)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z"/>
+  <path fill="url(#rose)" transform="translate(99.8 51.0) rotate(69.9) scale(0.562 1.016) translate(-20 -25.5)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z"/>
+  <path fill="url(#rose)" transform="translate(97.0 38.8) rotate(41.0) scale(0.652 1.269) translate(-20 -25.5)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z"/>
+  <path fill="url(#rose)" transform="translate(84.9 37.6) rotate(19.6) scale(0.873 1.126) translate(-20 -25.5)" d="M40 32.4983C40 43.0608 31.0457 51 20 51C8.9543 51 0 43.0608 0 32.4983C0 18.8759 20 0 20 0C20 0 40 18.8759 40 32.4983Z"/>
+</svg>

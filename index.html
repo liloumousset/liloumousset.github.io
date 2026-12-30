@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1440">
+  <title>Lilou Mousset · Portfolio</title>
+  <meta name="description" content="Portfolio de Lilou Mousset : vidéo, graphisme et contenus pour les réseaux. Je cherche un stage à partir du 20 avril 2027.">
+  <link rel="icon" href="images/lotus.svg">
+  <link rel="stylesheet" href="https://use.typekit.net/iwe1coq.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <img class="ornement" src="images/ornement.svg" alt="">
+
+  <!-- TODO : mettre le PDF du CV -->
+  <a class="libellule libellule-menu" href="#">
+    <img src="images/libellule.svg" alt=""><span>Mon CV</span>
+  </a>
+
+  <nav class="menu" aria-label="Menu">
+    <a href="#accueil">Accueil</a>
+    <a href="#qui-suis-je">Qui suis-je ?</a>
+    <a href="#projets-pro">Projets pro</a>
+    <a href="#projets-etudes">Projets d’études</a>
+    <a href="#competences">Compétences</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <div class="plantes" aria-hidden="true">
+      <div class="plante fleur-haut" data-vitesse="0">
+        <img class="tige" src="images/plantes/fleur-haut-tige.webp" alt="">
+        <img class="tete" src="images/plantes/fleur-haut-tete.webp" alt="">
+      </div>
+      <div class="plante feuille-droite" data-vitesse="1.2" data-place="0.8">
+        <img class="tige" src="images/plantes/feuille-droite-tige.webp" alt="">
+        <img class="tete" src="images/plantes/feuille-droite-tete.webp" alt="">
+      </div>
+      <div class="plante fleur-gauche" data-vitesse="1.1" data-place="0.6">
+        <img class="tige" src="images/plantes/fleur-gauche-tige.webp" alt="">
+        <img class="tete" src="images/plantes/fleur-gauche-tete.webp" alt="">
+      </div>
+      <div class="plante feuille-centre" data-vitesse="1.1" data-place="0.5">
+        <img class="tige" src="images/plantes/feuille-centre-tige.webp" alt="">
+        <img class="tete" src="images/plantes/feuille-centre-tete.webp" alt="">
+      </div>
+      <div class="plante fleur-droite" data-vitesse="1.1" data-place="0.6">
+        <img class="tige" src="images/plantes/fleur-droite-tige.webp" alt="">
+        <img class="tete" src="images/plantes/fleur-droite-tete.webp" alt="">
+      </div>
+      <div class="plante feuille-bas-droite" data-vitesse="1.1" data-place="0.5">
+        <img class="tige" src="images/plantes/feuille-bas-droite-tige.webp" alt="">
+        <img class="tete" src="images/plantes/feuille-bas-droite-tete.webp" alt="">
+      </div>
+      <div class="plante feuille-bas-gauche" data-vitesse="1.1" data-place="0.5">
+        <img class="tige" src="images/plantes/feuille-bas-gauche-tige.webp" alt="">
+        <img class="tete" src="images/plantes/feuille-bas-gauche-tete.webp" alt="">
+      </div>
+      <div class="plante fleur-bas" data-vitesse="1.1" data-place="0.7">
+        <img class="tige" src="images/plantes/fleur-bas-tige.webp" alt="">
+        <img class="tete" src="images/plantes/fleur-bas-tete.webp" alt="">
+      </div>
+      <div class="plante feuille-gauche" data-vitesse="1.1" data-place="0.15">
+        <img class="tige" src="images/plantes/feuille-gauche-tige.webp" alt="">
+        <img class="tete" src="images/plantes/feuille-gauche-tete.webp" alt="">
+      </div>
+      <div class="plante feuille-eau" data-vitesse="1.1" data-place="0.6">
+        <img class="tige" src="images/plantes/feuille-droite-tige.webp" alt="">
+        <img class="tete" src="images/plantes/feuille-droite-tete.webp" alt="">
+      </div>
+    </div>
+
+    <section id="accueil">
+      <p class="nom-ombre arrive gauche" data-avec="h1" aria-hidden="true">Lilou Mousset</p>
+      <h1 class="arrive gauche">Lilou Mousset</h1>
+      <p class="metier arrive gauche">Vidéo, graphisme et contenus pour les réseaux</p>
+      <p class="stage arrive gauche">Je cherche un stage à partir du 20 avril 2027</p>
+      <a class="lotus lotus-projets arrive gauche" href="#projets-pro">
+        <span>Mes projets</span>
+      </a>
+      <p class="mention arrive gauche" data-limite="1">Site dessiné et codé par mes soins : HTML, CSS et JavaScript</p>
+    </section>
+
+    <section id="qui-suis-je">
+      <h2 class="arrive gauche">Qui suis-je ?</h2>
+
+      <div class="bulle bulle-1 arrive gauche" data-apres="#qui-suis-je .lilou">
+        <p>Bonjour, moi c’est Lilou !<br>
+        Il y a quelques années, j’ai lancé ma friperie en ligne et j’en ai vécu jusqu’à la reprise de mes études. J’y ai acquis de nombreuses compétences, que j’ai décidé d’approfondir avec un BUT MMI, où j’ai d’ailleurs fini majeure de promo en première année.</p>
+      </div>
+
+      <div class="ombre" data-sur=".feuille-droite"></div>
+      <img class="lilou" data-sur=".feuille-droite" src="images/lilou-qui-suis-je.webp" alt="Lilou, tee-shirt rose, collier de perles, jupe blanche en tulle et chaussettes bleues">
+
+      <div class="bulle bulle-2 arrive droite" data-apres="#qui-suis-je .lilou" data-attente="0.4">
+        <p>Aujourd’hui, je suis en 2e année et j’apprends l’audiovisuel, le graphisme, la communication et le web.<br>
+        Créative et assidue, je m’investis à fond dans chaque projet. Des idées, j’en ai toujours, et j’adore les voir prendre vie !</p>
+      </div>
+
+      <ul class="domaines">
+        <li class="lotus ondes domaine-video arrive bas">
+          <span>Vidéo</span>
+        </li>
+        <li class="lotus ondes domaine-reseaux arrive bas">
+          <span>Réseaux sociaux</span>
+        </li>
+        <li class="lotus ondes domaine-web arrive bas">
+          <span>Web</span>
+        </li>
+        <li class="lotus ondes domaine-graphisme arrive bas">
+          <span>Graphisme</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projets-pro">
+      <h2 class="arrive gauche">Projets pro</h2>
+
+      <article class="lilao">
+        <div class="bulle texte arrive gauche" data-reste>
+          <p class="date">Depuis 2021</p>
+          <h3>Li Lao Thriftstore</h3>
+          <p>Je l’ai lancée seule et j’en ai vécu plusieurs années : des vêtements vintage chinés, réparés, photographiés puis vendus en ligne.</p>
+          <p class="roles">Sélection, photo, vidéo, réseaux sociaux, événements, comptabilité...</p>
+        </div>
+
+        <button class="zoom photo-1 arrive droite" data-reste>
+          <img src="images/projets/lilao-photo-1.jpg" alt="Photo pour Li Lao Thriftstore : tenue vintage sur un canapé">
+        </button>
+
+        <button class="zoom photo-2 arrive droite" data-reste>
+          <img src="images/projets/lilao-photo-2.jpg" alt="Photo pour Li Lao Thriftstore : haut drapé et jupe en dentelle">
+        </button>
+
+        <div class="feuille feuille-insta arrive gauche" data-avec=".lilao .telephone"></div>
+        <div class="feuille feuille-seule arrive gauche" data-avec=".lilao .telephone"></div>
+        <a class="telephone insta arrive gauche" href="https://www.instagram.com/lilaothriftstore/" target="_blank" rel="noopener">
+          <img src="images/projets/lilao-instagram.jpg" alt="Compte Instagram @lilaothriftstore">
+        </a>
+
+        <a class="lotus lotus-insta arrive gauche" data-avec=".lilao .telephone" href="https://www.instagram.com/lilaothriftstore/" target="_blank" rel="noopener">
+          <span>@lilaothriftstore</span>
+        </a>
+
+        <div class="magazine">
+          <button class="zoom page page-4">
+            <img src="images/projets/magazine-page-4.jpg" alt="Magazine, page 4 : wishlist">
+          </button>
+
+          <button class="zoom page page-3">
+            <img src="images/projets/magazine-page-3.jpg" alt="Magazine, page 3 : keep fashion eco, keep thrifting">
+          </button>
+
+          <button class="zoom page page-2">
+            <img src="images/projets/magazine-page-2.jpg" alt="Magazine, page 2 : who needs pink for valentine’s day ?">
+          </button>
+
+          <button class="zoom page page-1">
+            <img src="images/projets/magazine-page-1.jpg" alt="Magazine, page 1 : Mamichula Market">
+          </button>
+
+          <button class="zoom couverture arrive gauche">
+            <img src="images/projets/magazine-couverture.jpg" alt="Couverture du magazine Li Lao Thrift Store">
+          </button>
+        </div>
+      </article>
+
+      <article class="lemonade">
+        <div class="feuille arrive gauche" data-avec=".lemonade .telephone"></div>
+        <button class="zoom telephone arrive gauche" data-explique=".lemonade .bulle">
+          <video
+            src="videos/lemonade-party.mp4"
+            poster="videos/lemonade-party.jpg"
+            aria-label="Vidéo du pop-up Lemonade Party"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <button class="zoom affiche arrive gauche" data-explique=".lemonade .bulle">
+          <img src="images/projets/lemonade-affiche.jpg" alt="Affiche du pop-up Lemonade Party, 5, 6 et 7 juillet">
+        </button>
+
+        <div class="bulle texte arrive droite">
+          <p class="date">Juillet 2024 · Bordeaux</p>
+          <h3>Lemonade Party</h3>
+          <p>Pop-up avec 7 exposants : friperies, tatoueurs et créateurs de bijoux</p>
+          <p class="roles">Lieu, exposants, déco, communication, tournage et montage vidéo</p>
+        </div>
+      </article>
+
+      <article class="arras">
+        <div class="bulle texte arrive gauche">
+          <p class="date">2026 - Projet de BUT avec un vrai commanditaire</p>
+          <h3>Arras Film Festival</h3>
+          <p>Notre groupe a été choisi pour faire connaître le festival aux étudiants</p>
+          <p class="roles">Tournage, montage vidéo, photo, réseaux sociaux, gestion de projet, graphisme</p>
+        </div>
+
+        <div class="feuille feuille-video arrive bas" data-avec=".arras .venir"></div>
+        <button class="zoom telephone venir arrive bas" data-explique=".arras .texte">
+          <video
+            src="videos/aff-comment-venir.mp4"
+            poster="videos/aff-comment-venir.jpg"
+            aria-label="Vidéo : comment venir au Arras Film Festival"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <button class="zoom arrondi video-1 arrive droite" data-explique=".arras .texte">
+          <video
+            src="videos/aff-tableau.mp4"
+            poster="videos/aff-tableau.jpg"
+            aria-label="Vidéo : le tableau du projet"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <button class="zoom arrondi video-2 arrive droite" data-explique=".arras .texte">
+          <video
+            src="videos/aff-recap.mp4"
+            poster="videos/aff-recap.jpg"
+            aria-label="Vidéo : l’équipe AFF 4 Students"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <div class="feuille feuille-insta arrive gauche" data-avec=".arras .insta"></div>
+        <div class="feuille feuille-seule arrive gauche" data-avec=".arras .insta"></div>
+        <a class="telephone insta arrive gauche" data-explique=".arras .texte" href="https://www.instagram.com/aff4students/" target="_blank" rel="noopener">
+          <img src="images/projets/aff-instagram.jpg" alt="Compte Instagram @aff4students">
+        </a>
+
+        <a class="lotus lotus-insta arrive gauche" data-avec=".arras .insta" href="https://www.instagram.com/aff4students/" target="_blank" rel="noopener">
+          <span>@aff4students</span>
+        </a>
+
+        <button class="zoom affiche affiche-1 arrive droite" data-explique=".arras .texte">
+          <img src="images/projets/aff-ludig.jpg" alt="Affiche Grégoire Ludig, 9 novembre 2026">
+        </button>
+
+        <button class="zoom affiche affiche-2 arrive droite" data-explique=".arras .texte">
+          <img src="images/projets/aff-khojandi.jpg" alt="Affiche Kyan Khojandi, 6 novembre 2026">
+        </button>
+
+        <button class="zoom affiche affiche-3 arrive droite" data-explique=".arras .texte">
+          <img src="images/projets/aff-tranie.jpg" alt="Affiche Benjamin Tranié, 9 novembre 2026">
+        </button>
+
+        <button class="zoom arrondi radio-video arrive gauche" data-explique=".arras .radio">
+          <video
+            src="videos/radio-cherie-fm.mp4"
+            poster="videos/radio-cherie-fm.jpg"
+            aria-label="Vidéo : passage à la radio Chérie FM"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <button class="zoom arrondi radio-photo arrive gauche" data-explique=".arras .radio">
+          <img src="images/projets/radio-pfm.jpg" alt="L’équipe au studio de la radio PFM">
+        </button>
+
+        <div class="bulle radio arrive gauche">
+          <h4>2 passages à la radio</h4>
+          <p>Sur Chérie FM et PFM, une radio indépendante</p>
+        </div>
+
+        <div class="bulle france3 arrive droite">
+          <h4>Collab avec France 3</h4>
+          <p>Vidéos filmées et montées par nos soins<br>habillage par France 3</p>
+        </div>
+
+        <div class="feuille feuille-france3 arrive droite" data-avec=".arras .france3-video"></div>
+        <div class="feuille feuille-france3-bis arrive droite" data-avec=".arras .france3-video"></div>
+        <button class="zoom telephone france3-video arrive droite" data-explique=".arras .france3">
+          <video
+            src="videos/france-3.mp4"
+            poster="videos/france-3.jpg"
+            aria-label="Vidéo : les recommandations de AFF 4 Students pour France 3"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+      </article>
+    </section>
+
+    <section id="projets-etudes">
+      <h2 class="arrive gauche">Projets d’études</h2>
+
+      <article class="street">
+        <button class="zoom arrondi arrive gauche" data-explique=".street .bulle">
+          <video
+            src="videos/street-headz.mp4"
+            poster="images/projets/street-headz-video.jpg"
+            aria-label="Vidéo promo du festival Street Headz"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <div class="feuille arrive gauche" data-avec=".street .bulle"></div>
+        <button class="zoom ordi arrive gauche" data-avec=".street .bulle">
+          <img src="images/projets/street-headz-site.jpg" alt="Site du festival Street Headz">
+        </button>
+
+        <div class="bulle arrive gauche">
+          <p class="date">2026</p>
+          <h3>Street Headz</h3>
+          <p>Festival de culture urbaine imaginé : programmation, vidéo promo, site...</p>
+        </div>
+      </article>
+
+      <article class="ikea">
+        <button class="zoom affiche arrive droite" data-explique=".ikea .bulle">
+          <img src="images/projets/ikea.jpg" alt="Affiche IKEA : une danseuse cueille une pomme, des idées pour rêver">
+        </button>
+
+        <div class="bulle arrive droite">
+          <p class="date">2025</p>
+          <h3>Affiche IKEA</h3>
+          <p>Affiche fictive et publicitaire sur Photoshop</p>
+        </div>
+      </article>
+
+      <article class="bibboble">
+        <button class="zoom affiche arrive gauche" data-explique=".bibboble .bulle">
+          <img src="images/projets/bibboble-affiche.jpg" alt="Affiche Bibboble : c’est BIGrement bulleux !">
+        </button>
+
+        <button class="zoom arrondi arrive gauche" data-explique=".bibboble .bulle">
+          <img src="images/projets/bibboble-mockup.jpg" alt="Paquet de chewing-gums Bibboble">
+        </button>
+
+        <div class="bulle arrive gauche">
+          <p class="date">2026</p>
+          <h3>Bibboble</h3>
+          <p>Marque de chewing-gum inventée sur Illustrator</p>
+        </div>
+      </article>
+
+      <article class="moving">
+        <div class="feuille feuille-1 arrive droite" data-avec=".moving .ordi-1"></div>
+        <div class="feuille feuille-2 arrive bas" data-avec=".moving .lotus-deco"></div>
+        <div class="feuille feuille-3 arrive droite" data-avec=".moving .ordi-2"></div>
+        <button class="zoom ordi ordi-1 arrive droite" data-explique=".moving .bulle">
+          <video
+            src="videos/moving-frame-1.mp4"
+            poster="videos/moving-frame-1.jpg"
+            aria-label="Vidéo : la page d’accueil de l’exposition en ligne Moving Frame"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <button class="zoom ordi ordi-2 arrive droite" data-explique=".moving .bulle">
+          <video
+            src="videos/moving-frame-2.mp4"
+            poster="videos/moving-frame-2.jpg"
+            aria-label="Vidéo : une salle de l’exposition Moving Frame"
+            muted loop playsinline preload="none">
+          </video>
+        </button>
+
+        <div class="lotus lotus-deco arrive bas" data-explique=".moving .bulle"></div>
+        <div class="bulle arrive droite">
+          <p class="date">2026</p>
+          <h3>Moving Frame</h3>
+          <p>Exposition en ligne réalisée en 2 jours en collaboration avec des étudiants du BUT informatique</p>
+        </div>
+      </article>
+
+      <h2 class="titre-aussi arrive gauche">Et aussi…</h2>
+      <div class="carrousel" role="group" aria-label="Et aussi">
+        <button class="fleche precedent" aria-label="Projet précédent">
+          <img src="images/libellule.svg" alt="">
+        </button>
+
+        <button class="projet affiche" style="--ratio: 1.55">
+          <img src="images/carrousel/wkw.jpg" alt="">
+          <span class="nom"><b>Wong Kar Wai</b>Couverture de livre</span>
+        </button>
+
+        <button class="projet site" style="--ratio: 1.52">
+          <img src="images/carrousel/action.jpg" alt="">
+          <span class="nom"><b>Action !</b>Magazine en ligne</span>
+        </button>
+
+        <button class="projet affiche" style="--ratio: 0.706">
+          <img src="images/carrousel/tate.jpg" alt="">
+          <span class="nom"><b>Triangle(s)</b>Affiche</span>
+        </button>
+
+        <button class="projet photo" style="--ratio: 1">
+          <img src="images/carrousel/avatar.jpg" alt="">
+          <span class="nom"><b>Avatar</b>Illustration</span>
+        </button>
+
+        <button class="fleche suivant" aria-label="Projet suivant">
+          <img src="images/libellule.svg" alt="">
+        </button>
+
+        <div class="points" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section id="competences">
+      <h2 class="arrive gauche">Compétences</h2>
+
+      <ul class="competences">
+        <li class="bulle arrive gauche">
+          <h3>Vidéo</h3>
+          <p>Tournage, montage, motion design</p>
+        </li>
+        <li class="bulle arrive gauche">
+          <h3>Graphisme</h3>
+          <p>Affiche, illustration, logo</p>
+        </li>
+        <li class="bulle arrive droite">
+          <h3>Réseaux</h3>
+          <p>Contenus, photo, stratégie</p>
+        </li>
+        <li class="bulle arrive droite">
+          <h3>Web</h3>
+          <p>Maquette et intégration</p>
+        </li>
+      </ul>
+
+      <ul class="logiciels">
+        <li class="lotus ondes arrive bas">
+          <span>Premiere Pro<br>After Effects</span>
+        </li>
+        <li class="lotus ondes gros arrive bas">
+          <span>Photoshop<br>Illustrator<br>InDesign</span>
+        </li>
+        <li class="lotus ondes moyen arrive bas">
+          <span>Figma<br>HTML et CSS<br>WordPress</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <div class="vague vague-arriere" aria-hidden="true"></div>
+      <div class="vague vague-avant" aria-hidden="true"></div>
+
+      <div class="nenuphar nenuphar-1" data-sur=".feuille-eau"></div>
+      <div class="nenuphar nenuphar-2" data-sur=".feuille-eau" data-retard="0.9"></div>
+      <div class="nenuphar nenuphar-3" data-sur=".feuille-eau" data-retard="1"></div>
+      <img class="fleur-eau" data-sur=".feuille-eau" data-retard="0.9" src="images/plantes/fleur-eau.webp" alt="">
+      <p class="signature" data-sur=".feuille-eau" data-retard="0.9" aria-hidden="true">Lilou Mousset</p>
+
+      <div class="ombre" data-sur=".feuille-eau"></div>
+      <img class="lilou" data-sur=".feuille-eau" src="images/lilou-contact.webp" alt="">
+
+      <div class="bulle bulle-contact arrive gauche" data-apres="#contact .lilou">
+        <h2>On travaille <span>ensemble ?</span></h2>
+        <p class="recherche">Je cherche un stage à partir du 20 avril 2027</p>
+        <!-- TODO : CV aussi -->
+        <a class="libellule" href="#">
+          <img src="images/libellule.svg" alt="">
+          <span>Mon CV</span>
+        </a>
+        <p class="mail"><strong>Écrivez-moi !</strong><br>lilou.charlotte.mousset@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="grand" aria-label="Agrandissement">
+    <button class="fermer" aria-label="Fermer">×</button>
+    <div class="grand-contenu"></div>
+  </dialog>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
