@@ -1,0 +1,992 @@
+/* Version téléphone : ici 1rem = 10px sur un écran de 390px */
+html {
+  font-size: calc(100vw / 39);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+main {
+  height: 1137rem;
+  background: url("../images/fond/eau-telephone.jpg") top / 100% 100% no-repeat;
+}
+
+#accueil {
+  height: 72rem;
+}
+
+#qui-suis-je {
+  height: 138rem;
+}
+
+#projets-pro {
+  height: 444rem;
+}
+
+#projets-etudes {
+  height: 322rem;
+}
+
+#competences {
+  height: 70rem;
+}
+
+#contact {
+  height: 91rem;
+}
+
+#projets-pro {
+  scroll-margin-top: 0;
+}
+
+h2 {
+  font-size: 9.6rem;
+}
+
+.ornement {
+  display: none;
+}
+
+.gauche {
+  transform: translateX(-42rem);
+}
+
+.droite {
+  transform: translateX(42rem);
+}
+
+/* Menu */
+.bouton-menu {
+  display: block;
+  position: fixed;
+  z-index: 25;
+  top: 1.4rem;
+  right: 1.4rem;
+  width: 10rem;
+  height: 4.6rem;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #52ad97, #a3c489);
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 700;
+  box-shadow: 0 0 0 0.6rem rgba(163, 196, 137, 0.5);
+}
+
+.bouton-menu:focus-visible {
+  outline: none;
+  text-decoration: underline;
+}
+
+.menu {
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  padding-top: 9rem;
+  background: rgba(200, 236, 240, 0.95);
+}
+
+.menu a {
+  width: 22rem;
+  height: 6.4rem;
+  margin-bottom: 1.2rem;
+  font-size: 1.8rem;
+}
+
+.libellule-menu {
+  top: calc(50vh - 32rem);
+  left: 12.5rem;
+  z-index: 21;
+}
+
+.menu,
+.libellule-menu {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+.menu-ouvert .menu,
+.menu-ouvert .libellule-menu {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Plantes */
+.plante {
+  transform-origin: 0 0;
+}
+
+.fleur-haut {
+  top: 38rem;
+  left: 2rem;
+  scale: 0.42;
+}
+
+.fleur-haut .tige {
+  height: 2557.0rem;
+}
+
+.feuille-droite {
+  top: 139.9rem;
+  left: -23rem;
+  scale: 0.55;
+}
+
+.feuille-droite .tige {
+  height: 1778.8rem;
+}
+
+.fleur-gauche {
+  top: 306rem;
+  left: 10rem;
+  scale: 0.5;
+}
+
+.fleur-gauche .tige {
+  height: 1596.9rem;
+}
+
+.feuille-centre {
+  top: 346rem;
+  left: -3rem;
+  scale: 0.5;
+}
+
+.feuille-centre .tige {
+  height: 1516.7rem;
+}
+
+.fleur-droite {
+  top: 586rem;
+  left: -3rem;
+  scale: 0.5;
+}
+
+.fleur-droite .tige {
+  height: 1053.5rem;
+}
+
+.feuille-bas-droite {
+  top: 704rem;
+  left: -9rem;
+  scale: 0.5;
+}
+
+.feuille-bas-droite .tige {
+  height: 802.1rem;
+}
+
+.feuille-bas-gauche {
+  top: 868rem;
+  left: 11rem;
+  scale: 0.5;
+}
+
+.feuille-bas-gauche .tige {
+  height: 461.5rem;
+}
+
+.fleur-bas {
+  top: 953rem;
+  left: 9rem;
+  scale: 0.45;
+}
+
+.fleur-bas .tige {
+  height: 373.8rem;
+}
+
+.feuille-gauche {
+  top: 1034rem;
+  left: 19rem;
+  scale: 0.42;
+}
+
+.feuille-gauche .tige {
+  height: 164.3rem;
+}
+
+.feuille-eau {
+  top: 1106rem;
+  left: -9rem;
+  scale: 0.5;
+}
+
+/* Accueil */
+h1,
+.nom-ombre {
+  white-space: normal;
+  width: min-content;
+  padding-right: 3rem;
+  line-height: 0.82;
+}
+
+h1 {
+  top: 7rem;
+  left: 2.5rem;
+  font-size: 12.6rem;
+}
+
+.nom-ombre {
+  top: 8.4rem;
+  left: 3.6rem;
+  font-size: 13.4rem;
+}
+
+.metier {
+  top: 30rem;
+  left: 1rem;
+  width: 37rem;
+  font-size: 1.5rem;
+}
+
+.stage {
+  top: 33rem;
+  left: 1rem;
+  width: 37rem;
+  font-size: 1.5rem;
+}
+
+.lotus-projets {
+  top: 37rem;
+  left: 3rem;
+  width: 14.4rem;
+  height: 8.2rem;
+  font-size: 1.5rem;
+  padding-bottom: 2.6rem;
+}
+
+.mention {
+  top: 67.5rem;
+  left: 1rem;
+  width: 37rem;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+/* Qui suis-je ? */
+#qui-suis-je h2 {
+  top: 1rem;
+  left: 0;
+  width: 39rem;
+}
+
+.bulle-1,
+.bulle-2 {
+  font-size: 1.55rem;
+}
+
+.bulle-1 {
+  top: 13.5rem;
+  left: 1rem;
+  width: 37rem;
+  height: 29.5rem;
+  padding: 0 3.4rem;
+}
+
+.bulle-2 {
+  top: 91.5rem;
+  left: 1rem;
+  width: 37rem;
+  height: 27.5rem;
+  padding: 0 3.2rem;
+}
+
+.bulle-1::before,
+.bulle-contact::before {
+  background-image: url("../images/bulle-tel-bas.svg");
+}
+
+.bulle-1::before {
+  inset: 0 0 -4.4rem;
+}
+
+.bulle-contact::before {
+  inset: 0 0 -5.7rem;
+}
+
+.bulle-2::before {
+  inset: -4.1rem 0 0;
+  background-image: url("../images/bulle-tel-haut.svg");
+}
+
+#qui-suis-je .lilou {
+  top: 47.5rem;
+  left: 8rem;
+  width: 23rem;
+  height: 39.2rem;
+}
+
+#qui-suis-je .ombre {
+  top: 84.2rem;
+  left: 13.4rem;
+  width: 12.5rem;
+  height: 3.2rem;
+}
+
+.domaine-video {
+  top: 121.5rem;
+  left: 3rem;
+  width: 12rem;
+  height: 6.9rem;
+}
+
+.domaine-graphisme {
+  top: 121rem;
+  left: 23.5rem;
+  width: 12.6rem;
+  height: 7.2rem;
+}
+
+.domaine-reseaux {
+  top: 126.5rem;
+  left: 11.5rem;
+  width: 16.5rem;
+  height: 9.4rem;
+}
+
+.domaine-web {
+  top: 129.5rem;
+  left: 28rem;
+  width: 9.5rem;
+  height: 5.5rem;
+}
+
+/* Projets pro */
+#projets-pro > h2 {
+  top: 1rem;
+  left: 0;
+  width: 39rem;
+}
+
+.texte {
+  padding: 2.4rem 2.6rem;
+}
+
+.texte .date {
+  font-size: 1.35rem;
+  margin-bottom: 1.2rem;
+}
+
+.texte h3 {
+  font-size: 2.7rem;
+  margin: 0 0 1.5rem 1.4rem;
+}
+
+.texte p {
+  font-size: 1.6rem;
+}
+
+.texte .roles {
+  font-size: 1.45rem;
+  margin-top: 1.4rem;
+  text-wrap: balance;
+}
+
+.lilao .texte {
+  top: 14.5rem;
+  left: 1rem;
+  width: 37rem;
+  height: 29.3rem;
+}
+
+.photo-1 {
+  top: 49rem;
+  left: 2rem;
+  width: 35rem;
+  height: 22.4rem;
+}
+
+.photo-2 {
+  top: 73rem;
+  left: 2rem;
+  width: 17rem;
+  height: 21.3rem;
+}
+
+.lilao .telephone {
+  top: 73rem;
+  left: 20.4rem;
+}
+
+.lilao .lotus-insta {
+  top: 96.5rem;
+  left: 1.4rem;
+  width: 17.2rem;
+  height: 9.8rem;
+}
+
+.lilao .feuille-insta {
+  top: 103rem;
+  left: -1rem;
+  width: 39rem;
+  height: 4.6rem;
+}
+
+.lilao .feuille-seule {
+  top: 108.5rem;
+  left: 6rem;
+  width: 24rem;
+  height: 3rem;
+}
+
+.magazine {
+  top: 114rem;
+  left: 2.4rem;
+  width: 14rem;
+  height: 19.7rem;
+}
+
+.page {
+  top: 1.6rem;
+  left: 0.5rem;
+  width: 13.2rem;
+  height: 16.5rem;
+}
+
+.page-1 {
+  --x: 7rem;
+}
+
+.page-2 {
+  --x: 11.4rem;
+}
+
+.page-3 {
+  --x: 16rem;
+}
+
+.page-4 {
+  --x: 20.6rem;
+}
+
+.lemonade .texte {
+  top: 142rem;
+  left: 0.5rem;
+  width: 38rem;
+  height: 24.8rem;
+}
+
+.lemonade .telephone {
+  top: 172rem;
+  left: 2rem;
+}
+
+.lemonade .affiche {
+  top: 174.5rem;
+  left: 20.4rem;
+  width: 16.8rem;
+  height: 23.7rem;
+}
+
+.lemonade .feuille {
+  top: 202.5rem;
+  left: 0.4rem;
+  width: 20rem;
+  height: 4rem;
+}
+
+.arras .texte {
+  top: 216.5rem;
+  left: 0.5rem;
+  width: 38rem;
+  height: 24.8rem;
+}
+
+.arras .venir {
+  top: 246rem;
+  left: 2rem;
+}
+
+.arras .feuille-video {
+  top: 276.5rem;
+  left: 0;
+  width: 20.5rem;
+  height: 4rem;
+}
+
+.arras .insta {
+  top: 251rem;
+  left: 20.4rem;
+}
+
+.arras .feuille-insta {
+  top: 281.6rem;
+  left: 16rem;
+  width: 24rem;
+  height: 4.4rem;
+}
+
+.arras .lotus-insta {
+  top: 282rem;
+  left: 1.4rem;
+  width: 17.2rem;
+  height: 9.8rem;
+}
+
+.arras .feuille-seule {
+  top: 290rem;
+  left: -2rem;
+  width: 22rem;
+  height: 3rem;
+}
+
+.arras .video-1 {
+  top: 297rem;
+  left: 2rem;
+  width: 35rem;
+  height: 19.7rem;
+}
+
+.arras .video-2 {
+  top: 318.2rem;
+  left: 2rem;
+  width: 35rem;
+  height: 19.7rem;
+}
+
+.arras .affiche-1 {
+  top: 340rem;
+  left: 2.0rem;
+  width: 11.2rem;
+  height: 15.8rem;
+}
+
+.arras .affiche-2 {
+  top: 340rem;
+  left: 13.9rem;
+  width: 11.2rem;
+  height: 15.8rem;
+}
+
+.arras .affiche-3 {
+  top: 340rem;
+  left: 25.8rem;
+  width: 11.2rem;
+  height: 15.8rem;
+}
+
+.arras .radio-video {
+  top: 362rem;
+  left: 2rem;
+  width: 30rem;
+  height: 16.9rem;
+}
+
+.arras .radio-photo {
+  top: 375.5rem;
+  left: 16.5rem;
+  width: 20.5rem;
+  height: 15.4rem;
+}
+
+.arras .radio {
+  top: 387.5rem;
+  left: 1.5rem;
+  width: 27rem;
+  height: 11rem;
+}
+
+.arras .france3 {
+  top: 409rem;
+  left: 0.6rem;
+  width: 22rem;
+  height: 15.5rem;
+  padding: 0.2rem 1.6rem 0;
+  font-size: 1.4rem;
+}
+
+.arras .france3-video {
+  top: 402rem;
+  left: 21.2rem;
+}
+
+.arras .feuille-france3 {
+  top: 432.6rem;
+  left: 19rem;
+  width: 20rem;
+  height: 4rem;
+}
+
+.arras .feuille-france3-bis {
+  top: 438rem;
+  left: 10rem;
+  width: 15rem;
+  height: 2.4rem;
+}
+
+.bulle h4 {
+  font-size: 1.9rem;
+}
+
+.arras .france3 h4 {
+  font-size: 1.75rem;
+}
+
+/* Projets d'études */
+#projets-etudes > h2 {
+  top: 1rem;
+  left: 0;
+  width: 39rem;
+}
+
+.street .arrondi {
+  top: 14rem;
+  left: 2rem;
+  width: 35rem;
+  height: 19.7rem;
+}
+
+.street .ordi {
+  top: 35.5rem;
+  left: 11rem;
+  width: 26rem;
+  height: 14.4rem;
+}
+
+.street .feuille {
+  top: 49rem;
+  left: 7rem;
+  width: 33rem;
+  height: 4rem;
+}
+
+.street .bulle {
+  top: 55rem;
+  left: 2.5rem;
+  width: 34rem;
+  height: 18.5rem;
+}
+
+.ikea .affiche {
+  top: 79rem;
+  left: 6.5rem;
+  width: 26rem;
+  height: 36.8rem;
+}
+
+.ikea .bulle {
+  top: 117.5rem;
+  left: 3rem;
+  width: 33rem;
+  height: 16.4rem;
+}
+
+.bibboble .affiche {
+  top: 140rem;
+  left: 2rem;
+  width: 17rem;
+  height: 24.1rem;
+}
+
+.bibboble .arrondi {
+  top: 144rem;
+  left: 20.4rem;
+  width: 16.8rem;
+  height: 12.6rem;
+}
+
+.bibboble .bulle {
+  top: 166rem;
+  left: 4rem;
+  width: 31rem;
+  height: 16.9rem;
+}
+
+.moving .ordi-1 {
+  top: 189rem;
+  left: 2rem;
+  width: 35rem;
+  height: 18.4rem;
+}
+
+.moving .ordi-2 {
+  top: 213rem;
+  left: 13rem;
+  width: 24rem;
+  height: 13.3rem;
+}
+
+.moving .feuille-1 {
+  top: 206rem;
+  left: -1rem;
+  width: 41rem;
+  height: 4rem;
+}
+
+.moving .feuille-2 {
+  top: 217.5rem;
+  left: -4rem;
+  width: 18rem;
+  height: 2.5rem;
+}
+
+.moving .feuille-3 {
+  top: 225rem;
+  left: 9rem;
+  width: 31rem;
+  height: 4rem;
+}
+
+.moving .lotus-deco {
+  top: 211.5rem;
+  left: 0.4rem;
+  width: 12rem;
+  height: 6.9rem;
+}
+
+.moving .bulle {
+  top: 231.5rem;
+  left: 1.5rem;
+  width: 36rem;
+  height: 19.4rem;
+}
+
+#projets-etudes > .titre-aussi {
+  top: 256rem;
+  left: 0;
+  width: 39rem;
+}
+
+/* Carrousel */
+.carrousel {
+  top: 269rem;
+  width: 39rem;
+  height: 36rem;
+}
+
+.projet {
+  --x: 48rem;
+  --y: 17rem;
+  bottom: calc(36rem - var(--y));
+}
+
+.cache-gauche {
+  --x: -9rem;
+}
+
+.au-milieu {
+  --x: 19.5rem;
+  --y: 19rem;
+  --l: 23rem;
+  --h: 16rem;
+}
+
+.a-gauche {
+  --x: 4.6rem;
+  --y: 17rem;
+  --l: 12rem;
+  --h: 9.5rem;
+}
+
+.a-droite {
+  --x: 34.4rem;
+  --y: 17rem;
+  --l: 12rem;
+  --h: 9.5rem;
+}
+
+.nom {
+  width: 20rem;
+  margin-left: -10rem;
+}
+
+.au-milieu .nom {
+  opacity: 1;
+}
+
+.projet:not(.au-milieu) .nom {
+  opacity: 0;
+}
+
+.carrousel .projet:hover {
+  --l: 12rem;
+  --h: 9.5rem;
+}
+
+.carrousel .au-milieu:hover {
+  --l: 23rem;
+  --h: 16rem;
+}
+
+.carrousel:has(.projet:hover) .projet:not(:hover):is(.au-milieu, .a-gauche, .a-droite) {
+  opacity: 1;
+}
+
+.fleche {
+  top: 20.5rem;
+  width: 9rem;
+  height: 8rem;
+  scale: 0.8;
+}
+
+.precedent {
+  left: 0;
+}
+
+.suivant {
+  left: 30rem;
+}
+
+.fleche img {
+  top: 1.6rem;
+  left: 0.3rem;
+}
+
+.fleche::after {
+  top: 3.4rem;
+}
+
+.points {
+  display: flex;
+  top: 31rem;
+  left: 19.5rem;
+}
+
+/* Compétences */
+#competences h2 {
+  top: 1rem;
+  left: 0;
+  width: 39rem;
+}
+
+.competences,
+.logiciels {
+  flex-wrap: wrap;
+  left: 1.2rem;
+  width: 36.6rem;
+  height: auto;
+}
+
+.competences {
+  top: 13.5rem;
+  gap: 1.4rem;
+}
+
+.competences .bulle {
+  width: 17.6rem;
+  height: 12.2rem;
+  padding: 0 1rem 0.4rem;
+}
+
+.competences h3 {
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+}
+
+.competences p {
+  font-size: 1.45rem;
+}
+
+.logiciels {
+  top: 43rem;
+  justify-content: center;
+  gap: 0.6rem 1rem;
+}
+
+.logiciels .lotus {
+  width: 16.4rem;
+}
+
+.logiciels .gros,
+.logiciels .moyen {
+  width: 18.4rem;
+  height: 10.8rem;
+  padding-bottom: 2rem;
+}
+
+/* Contact */
+.bulle-contact {
+  top: 1rem;
+  left: 1rem;
+  width: 37rem;
+  height: 38rem;
+  padding: 6rem 1rem 0;
+}
+
+.bulle-contact h2 {
+  margin-left: 0;
+  font-size: 7rem;
+}
+
+.bulle-contact h2 span {
+  padding-left: 8rem;
+}
+
+.recherche {
+  margin-top: 1.4rem;
+  font-size: 1.5rem;
+}
+
+.bulle-contact .libellule {
+  margin-top: 0.5rem;
+}
+
+.mail {
+  margin-top: 0.5rem;
+  font-size: 1.35rem;
+}
+
+#contact .lilou {
+  top: 45rem;
+  left: 10rem;
+  width: 19.6rem;
+  height: 33.4rem;
+}
+
+#contact .ombre {
+  top: 75.9rem;
+  left: 16.4rem;
+  width: 9.8rem;
+  height: 2.6rem;
+}
+
+.signature {
+  top: 77.2rem;
+  left: 0.75rem;
+  font-size: 9.6rem;
+  word-spacing: -0.44rem;
+  padding-right: 2rem;
+  -webkit-text-stroke-width: 0.12rem;
+}
+
+.fleur-eau {
+  top: 71rem;
+  left: 23rem;
+  width: 24rem;
+}
+
+.nenuphar-1 {
+  top: 75.6rem;
+  left: 8rem;
+  width: 24rem;
+  height: 3.2rem;
+}
+
+.nenuphar-2 {
+  top: 81.5rem;
+  left: 21rem;
+  width: 30rem;
+  height: 3.8rem;
+}
+
+.nenuphar-3 {
+  top: 87rem;
+  left: 3rem;
+  width: 15rem;
+  height: 2rem;
+}
+
+.vague {
+  height: 26rem;
+}
+
+.vague-arriere {
+  background-size: 104rem 26rem;
+  --largeur: 104rem;
+}
+
+.vague-avant {
+  background-size: 69.4rem 26rem;
+  --largeur: -69.4rem;
+}

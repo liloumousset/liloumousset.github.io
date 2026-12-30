@@ -31,6 +31,7 @@
 html {
   font-size: calc(100vw / 144);
   scroll-behavior: smooth;
+  overflow-anchor: none;
 }
 
 html,
@@ -161,6 +162,11 @@ button:focus-visible {
 
   top: max(14.5rem, calc(50vh - 20.3rem));
   left: 121.7rem;
+}
+
+/* seulement sur téléphone */
+.bouton-menu {
+  display: none;
 }
 
 .menu a {
@@ -938,10 +944,10 @@ h1 {
 
 /* Li Lao Thriftstore */
 .lilao .texte {
-  top: 17.8rem;
+  top: 17.2rem;
   left: 10rem;
   width: 41.6rem;
-  height: 32.2rem;
+  height: 33.2rem;
 }
 
 .photo-1 {
@@ -1009,7 +1015,7 @@ h1 {
   top: 106.9rem;
   left: 77.8rem;
   width: 42.8rem;
-  height: 27.7rem;
+  height: 28.1rem;
 }
 
 .lemonade .feuille {
@@ -1024,7 +1030,7 @@ h1 {
   top: 155.3rem;
   left: 11rem;
   width: 41.6rem;
-  height: 29rem;
+  height: 28.1rem;
 }
 
 .arras .venir {
@@ -1114,11 +1120,16 @@ h1 {
   height: 20.5rem;
 }
 
+.arras .radio,
+.arras .france3 {
+  padding-top: 0.2rem;
+}
+
 .arras .radio {
   top: 260.2rem;
   left: 9.9rem;
   width: 31.3rem;
-  height: 13.9rem;
+  height: 11.8rem;
 }
 
 .arras .france3 {
@@ -1233,8 +1244,8 @@ h1 {
   top: 52.3rem;
   left: 9rem;
   width: 35rem;
-  height: 19.7rem;
-  padding-bottom: 2.6rem;
+  height: 19.3rem;
+  padding-bottom: 2.2rem;
 }
 
 /* Affiche IKEA */
@@ -1249,8 +1260,8 @@ h1 {
   top: 55.2rem;
   left: 79.7rem;
   width: 35rem;
-  height: 16.8rem;
-  padding-bottom: 2.6rem;
+  height: 16.4rem;
+  padding-bottom: 2.2rem;
 }
 
 /* Bibboble */
@@ -1272,8 +1283,8 @@ h1 {
   top: 98.1rem;
   left: 38.4rem;
   width: 33rem;
-  height: 17.3rem;
-  padding-bottom: 2.6rem;
+  height: 16.9rem;
+  padding-bottom: 2.2rem;
 }
 
 /* Moving Frame */
@@ -1324,8 +1335,8 @@ h1 {
   top: 121.5rem;
   left: 74rem;
   width: 44rem;
-  height: 19.8rem;
-  padding-bottom: 2.6rem;
+  height: 19.4rem;
+  padding-bottom: 2.2rem;
 }
 
 #projets-etudes .bulle .date {
@@ -1609,7 +1620,7 @@ h1 {
 .competences .bulle {
   position: relative;
   width: 22rem;
-  padding: 0 2rem;
+  padding: 0 2rem 0.4rem;
 }
 
 .competences p {
@@ -1646,7 +1657,7 @@ h1 {
   left: 9.6rem;
   width: 52rem;
   height: 45.4rem;
-  padding: 5.2rem 2rem 0;
+  padding: 7.8rem 2rem 0;
   justify-content: flex-start;
   z-index: 8;
 }
@@ -1711,36 +1722,48 @@ h1 {
 
 .bulle-contact h2 {
   margin-left: -2.4rem;
-  font-size: 9.2rem;
+  font-size: 8.4rem;
   line-height: 0.68;
 }
 
 .bulle-contact h2 span {
   display: block;
-  padding-left: 19.7rem;
+  padding-left: 18rem;
 }
 
 .recherche {
-  margin-top: 2.2rem;
-  font-size: 2.05rem;
+  margin-top: 1.8rem;
+  font-size: 1.85rem;
   letter-spacing: 0.02em;
   white-space: nowrap;
 }
 
 .bulle-contact .libellule {
-  margin-top: 1.8rem;
+  margin-top: 0.8rem;
 }
 
 .mail {
   margin-top: 0.8rem;
-  font-size: 1.9rem;
+  font-size: 1.7rem;
   font-weight: 700;
   letter-spacing: 0.011em;
   color: var(--vert-fonce);
 }
 
 .mail strong {
+  color: #da598f;
+}
+
+.mail button {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.3rem;
+}
+
+.mail button:hover,
+.mail button:focus-visible {
   color: var(--framboise);
+  outline: none;
 }
 
 #contact .lilou,

@@ -1,4 +1,5 @@
 const moinsAnimations = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const telephone = matchMedia('(max-width: 700px)');
 
 // Apparition au scroll
 const elements = Array.from(document.querySelectorAll('.arrive:not([data-avec])'));
@@ -25,6 +26,9 @@ function sortiEnHaut(i) {
   const hauteur = places[i].hauteur;
   const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
 
+  if (telephone.matches) {
+    return haut + hauteur < 6 * rem;
+  }
   if (element.tagName === 'H2') {
     return haut + hauteur * 1.2 < 0;
   }
@@ -63,7 +67,7 @@ function afficherElements() {
     }
 
     let dansEcran = places[i].haut < window.scrollY + window.innerHeight * limite && !sorti;
-    if (infos.apres && !document.querySelector(infos.apres).classList.contains('visible')) {
+    if (infos.apres && !telephone.matches && !document.querySelector(infos.apres).classList.contains('visible')) {
       dansEcran = false;
     }
 
@@ -111,7 +115,8 @@ function bougerPlantes() {
   surPlante.forEach(function (element) {
     const plante = document.querySelector(element.dataset.sur);
     const retard = (element.dataset.retard || 0) * (finDePage - plante.arrivee);
-    const decalage = Math.max(0, (plante.arrivee + retard - window.scrollY) * plante.dataset.vitesse);
+    let decalage = Math.max(0, (plante.arrivee + retard - window.scrollY) * plante.dataset.vitesse);
+    if (telephone.matches && element.closest('#contact')) decalage = 0;
     element.style.translate = '0 ' + decalage + 'px';
     element.classList.toggle('visible', decalage < hauteurEcran * 0.06);
   });
@@ -133,6 +138,26 @@ function changerOnglet() {
     lien.classList.toggle('actif', i === active);
   });
 }
+
+
+// Menu sur téléphone
+const boutonMenu = document.querySelector('.bouton-menu');
+
+function ouvrirMenu(ouvert) {
+  document.body.classList.toggle('menu-ouvert', ouvert);
+  boutonMenu.setAttribute('aria-expanded', ouvert);
+  boutonMenu.textContent = ouvert ? 'Fermer' : 'Menu';
+}
+
+boutonMenu.addEventListener('click', function () {
+  ouvrirMenu(!document.body.classList.contains('menu-ouvert'));
+});
+document.querySelector('.menu').addEventListener('click', function () {
+  ouvrirMenu(false);
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') ouvrirMenu(false);
+});
 
 
 // Magazine
@@ -298,6 +323,18 @@ fenetre.addEventListener('close', function () {
   contenu.replaceChildren();
 });
 
+// Copier le mail
+const boutonMail = document.querySelector('.mail button');
+const messageMail = document.querySelector('.mail strong');
+
+boutonMail.addEventListener('click', function () {
+  navigator.clipboard.writeText(boutonMail.textContent).then(function () {
+    messageMail.textContent = 'Adresse copiée !';
+    setTimeout(function () {
+      messageMail.textContent = 'Écrivez-moi !';
+    }, 2000);
+  });
+});
 
 // À enlever quand le CV sera en ligne
 document.querySelectorAll('a[href="#"]').forEach(function (lien) {

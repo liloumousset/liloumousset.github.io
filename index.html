@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=1440">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lilou Mousset · Portfolio</title>
   <meta name="description" content="Portfolio de Lilou Mousset : vidéo, graphisme et contenus pour les réseaux. Je cherche un stage à partir du 20 avril 2027.">
   <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -10,9 +10,12 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="https://use.typekit.net/iwe1coq.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/telephone.css" media="(max-width: 700px)">
 </head>
 <body>
   <img class="ornement" src="images/ornement.svg" alt="">
+
+  <button class="bouton-menu" aria-expanded="false">Menu</button>
 
   <!-- TODO : mettre le PDF du CV -->
   <a class="libellule libellule-menu" href="#">
@@ -183,9 +186,9 @@
         </button>
 
         <div class="bulle texte arrive droite">
-          <p class="date">Juillet 2024 · Bordeaux</p>
+          <p class="date">Juillet 2024 - Bordeaux</p>
           <h3>Lemonade Party</h3>
-          <p>Pop-up avec 7 exposants : friperies, tatoueurs et créateurs de bijoux</p>
+          <p>Pop-up avec : friperies, tatoueurs et créateurs de bijoux</p>
           <p class="roles">Lieu, exposants, déco, communication, tournage et montage vidéo</p>
         </div>
       </article>
@@ -263,7 +266,7 @@
 
         <div class="bulle radio arrive gauche">
           <h4>2 passages à la radio</h4>
-          <p>Sur Chérie FM et PFM, une radio indépendante</p>
+          <p>Sur Chérie FM et PFM</p>
         </div>
 
         <div class="bulle france3 arrive droite">
@@ -457,7 +460,7 @@
           <img src="images/libellule.svg" alt="">
           <span>Mon CV</span>
         </a>
-        <p class="mail"><strong>Écrivez-moi !</strong><br>lilou.charlotte.mousset@gmail.com</p>
+        <p class="mail"><strong aria-live="polite">Écrivez-moi !</strong><br><button title="Copier l’adresse">lilou.charlotte.mousset@gmail.com</button></p>
       </div>
     </section>
   </main>
