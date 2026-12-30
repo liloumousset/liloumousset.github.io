@@ -64,6 +64,13 @@ h2,
   font-variant-ligatures: none;
 }
 
+/* sinon Safari coupe la fin du t */
+h1,
+.nom-ombre,
+.signature {
+  padding-right: 6rem;
+}
+
 h2 {
   font-size: 13rem;
   line-height: 1.15;
